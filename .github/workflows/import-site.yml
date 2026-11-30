@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download and extract site
         run: |
-          curl -sSL --retry 3 -o /tmp/site.zip "https://tmpfiles.org/dl/w7AmYD1KAthr/site.zip"
+          curl -sSL --retry 2 -o /tmp/site.zip "https://tmpfiles.org/dl/1796017965.010c0effe354be7b/w7AmYD1KAthr/site.zip"
           file /tmp/site.zip
           unzip -o /tmp/site.zip -d .
           ls -la
