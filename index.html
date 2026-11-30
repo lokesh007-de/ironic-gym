@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IronIc Gym — Lift heavy. Stay ironic.</title>
+<meta name="description" content="IronIc Gym is a 24/7 strength club in Bengaluru: coached strength programmes, hypertrophy lab, boxing, recovery and a shop full of iron.">
+<meta name="theme-color" content="#070708">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0e11'/%3E%3Cpath d='M14 32h36M20 20v24M44 20v24M9 26v12M55 26v12' stroke='%23ff5a1f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ══════════════════ NAVBAR (3D) ══════════════════ -->
+<header class="nav-shell" id="navShell">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="IronIc Gym home">
+      <span class="brand-plate" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="26" height="26"><path d="M9 20h22M13 13v14M27 13v14M6 16v8M34 16v8" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">IRON<span class="brand-accent">IC</span><em>GYM</em></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#about" data-nav>About</a></li>
+      <li><a href="#services" data-nav>Services</a></li>
+      <li><a href="#products" data-nav>Shop</a></li>
+      <li><a href="#features" data-nav>Facilities</a></li>
+      <li><a href="#gallery" data-nav>Gallery</a></li>
+      <li><a href="#faq" data-nav>FAQ</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Search the site">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.4-3.4"/></svg>
+      </button>
+      <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="Switch to light mode">
+        <svg class="ico-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8 8 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+      </button>
+      <button class="icon-btn" id="notifBtn" type="button" aria-label="Notifications" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 1 0-12 0c0 5-2 6-2 6h16s-2-1-2-6"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></svg>
+        <span class="notif-dot" id="notifDot" hidden></span>
+      </button>
+      <button class="icon-btn cart-btn" id="cartBtn" type="button" aria-label="Open cart" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2.2l2.4 11.2h10.1L20 7H6"/><circle cx="9.5" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="btn btn-primary btn-sm nav-cta" id="loginBtn" type="button" data-open-auth="login">Member login</button>
+      <button class="account-chip" id="accountChip" type="button" hidden aria-label="Open your profile">
+        <span class="avatar" id="avatarInitials">IG</span>
+        <span class="account-meta"><strong id="accountName">Member</strong><em>Dashboard</em></span>
+      </button>
+      <button class="hamburger" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile drawer -->
+<div class="mobile-nav" id="mobileNav" hidden>
+  <div class="mobile-nav-inner">
+    <p class="eyebrow">Menu</p>
+    <a href="#about" data-mobile-link>About <span>01</span></a>
+    <a href="#services" data-mobile-link>Services <span>02</span></a>
+    <a href="#products" data-mobile-link>Shop <span>03</span></a>
+    <a href="#features" data-mobile-link>Facilities <span>04</span></a>
+    <a href="#testimonials" data-mobile-link>Members <span>05</span></a>
+    <a href="#gallery" data-mobile-link>Gallery <span>06</span></a>
+    <a href="#faq" data-mobile-link>FAQ <span>07</span></a>
+    <a href="#contact" data-mobile-link>Contact <span>08</span></a>
+    <button class="btn btn-primary" type="button" data-open-auth="signup">Start free trial</button>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <img class="hero-bg-img" id="heroBg" src="assets/hero-3d.jpg" alt="">
+      <div class="hero-veil"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="pulse-dot"></span> Strength club · Bengaluru · Open 24/7</p>
+        <h1 class="hero-title">
+          <span class="line">LIFT</span>
+          <span class="line metal">HEAVY.</span>
+          <span class="line">STAY</span>
+          <span class="line outline">IRONIC.</span>
+        </h1>
+        <p class="hero-lead">A very serious strength gym with a very unserious attitude. Chrome plates, real coaching, zero ego — and a room full of people who will absolutely cheer for your last rep.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" type="button" data-open-auth="signup">
+            Start 7-day free trial
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </button>
+          <a class="btn btn-ghost btn-lg" href="#gallery">Tour the floor</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Members</dt><dd data-count="1240">0</dd></div>
+          <div><dt>Coaches</dt><dd data-count="18">0</dd></div>
+          <div><dt>Sq. feet</dt><dd data-count="8200">0</dd></div>
+          <div><dt>Open</dt><dd>24/7</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-stage" aria-hidden="true">
+        <div class="hero-frame">
+          <div class="hero-canvas" id="heroCanvas"></div>
+          <div class="hero-tag">
+            <span class="dot"></span> LIVE 3D · 2.5 KG
+          </div>
+          <div class="float-chip float-chip--1"><strong>+38%</strong><span>avg. strength in 6 months</span></div>
+          <div class="float-chip float-chip--2"><strong>4.9★</strong><span>1,240 member reviews</span></div>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#about"><span></span>Scroll</a>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>No ego · Just iron</span><span>Chalk up</span><span>Squat deep</span><span>Stay ironic</span><span>Coached, not bossed</span>
+      <span>No ego · Just iron</span><span>Chalk up</span><span>Squat deep</span><span>Stay ironic</span><span>Coached, not bossed</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════ ABOUT ══════════════════ -->
+  <section class="section" id="about">
+    <div class="container split">
+      <div class="about-visual reveal">
+        <div class="frame-3d tilt">
+          <div class="frame-3d-inner">
+            <img src="assets/about-3d.jpg" alt="Member pulling a loaded barbell in the IronIc Gym deadlift zone" loading="lazy">
+          </div>
+          <div class="float-card float-card--stat">
+            <strong>94%</strong>
+            <span>of members are still training with us after 12 months</span>
+          </div>
+          <div class="float-card float-card--badge">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 3 2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L3.4 9.3l6-.8L12 3Z"/></svg>
+            <span>Best strength gym<br><em>Bengaluru 2025</em></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow">01 — About us</p>
+        <h2 class="section-title">SERIOUS IRON.<br><span class="metal">UNSERIOUS PEOPLE.</span></h2>
+        <p class="section-lead">IronIc started in 2019 with four racks, one coach and a hand-painted sign that said “please re-rack your weights, we’re not your mum”. We’ve grown to 8,200 sq ft of platforms, machines and recovery rooms — but the sign stayed.</p>
+        <ul class="check-list">
+          <li><span class="tick">✓</span> 18 certified coaches, 1:6 coaching ratio in every strength class</li>
+          <li><span class="tick">✓</span> Plate-loaded everything — calibrated bars, competition benches, deadlift platforms</li>
+          <li><span class="tick">✓</span> Form-check cameras on the main platform, with 3D replay on your phone</li>
+          <li><span class="tick">✓</span> No lock-in contracts. Cancel with one tap, no guilt-trip phone call</li>
+        </ul>
+        <div class="about-actions">
+          <a class="btn btn-ghost" href="#services">See what we coach</a>
+          <a class="link-arrow" href="#contact">Book a walkthrough
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SERVICES ══════════════════ -->
+  <section class="section section--tint" id="services">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">02 — Services</p>
+          <h2 class="section-title">WHAT WE ACTUALLY DO</h2>
+        </div>
+        <p class="section-note">Six ways to get strong. Pick one, or let a coach build you a mix — the first assessment is always free.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card tilt reveal">
+          <div class="card-depth">
+            <span class="card-index">01</span>
+            <span class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 16h18M11 9v14M21 9v14M4 13v6M28 13v6"/></svg>
+            </span>
+            <h3>Strength coaching</h3>
+            <p>1:1 barbell coaching built around squat, bench, deadlift and press. Programming written for your body, not a template.</p>
+            <footer><span>From ₹4,200 / mo</span><em>1:1</em></footer>
+          </div>
+        </article>
+
+        <article class="service-card tilt reveal">
+          <div class="card-depth">
+            <span class="card-index">02</span>
+            <span class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 5 4 11l12 6 12-6-12-6Z"/><path d="m4 21 12 6 12-6M4 16l12 6 12-6"/></svg>
+            </span>
+            <h3>Hypertrophy lab</h3>
+            <p>Four-day upper/lower splits with tracked volume and a coach who will absolutely notice if you skip legs.</p>
+            <footer><span>From ₹3,600 / mo</span><em>Group</em></footer>
+          </div>
+        </article>
+
+        <article class="service-card tilt reveal">
+          <div class="card-depth">
+            <span class="card-index">03</span>
+            <span class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 7h10l-2 8h-6l-2-8Z"/><path d="M13 15v6a5 5 0 0 0 10 0v-2"/><path d="M8 25c-2-2-2-6 0-8"/></svg>
+            </span>
+            <h3>Boxing &amp; conditioning</h3>
+            <p>Bag work, footwork and engine-building circuits. Gloves provided, ego optional, sweat guaranteed.</p>
+            <footer><span>From ₹2,900 / mo</span><em>45 min</em></footer>
+          </div>
+        </article>
+
+        <article class="service-card tilt reveal">
+          <div class="card-depth">
+            <span class="card-index">04</span>
+            <span class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 6a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/><path d="M16 12v8M9 16h14M12 27l4-7 4 7"/></svg>
+            </span>
+            <h3>Mobility &amp; recovery</h3>
+            <p>Guided stretch, sauna and compression sessions. The reason our 40-year-olds still out-lift the interns.</p>
+            <footer><span>From ₹1,800 / mo</span><em>Drop-in</em></footer>
+          </div>
+        </article>
+
+        <article class="service-card tilt reveal">
+          <div class="card-depth">
+            <span class="card-index">05</span>
+            <span class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 28c6 0 9-4 9-9 0-6-5-10-7-15-1 4-3 5-5 8-1 2-2 4-2 6 0 2 1 3 2 4 0-3 1-4 2-5 0 6 1 11 1 11Z"/></svg>
+            </span>
+            <h3>Nutrition coaching</h3>
+            <p>Simple, food-first plans and monthly check-ins. No powders required, no chicken-and-rice-only nonsense.</p>
+            <footer><span>From ₹2,400 / mo</span><em>Online</em></footer>
+          </div>
+        </article>
+
+        <article class="service-card tilt reveal">
+          <div class="card-depth">
+            <span class="card-index">06</span>
+            <span class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="4"/><circle cx="22" cy="12" r="3.2"/><path d="M4 26c0-4 3.2-7 7-7s7 3 7 7M19 26c0-3 2-5.4 5-5.4s4 2.4 4 5.4"/></svg>
+            </span>
+            <h3>Small-group classes</h3>
+            <p>Six people, one coach, one hour. Strength, kettlebells and conditioning — 32 classes a week to pick from.</p>
+            <footer><span>From ₹2,400 / mo</span><em>Max 6</em></footer>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ PRODUCTS ══════════════════ -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">03 — Shop</p>
+          <h2 class="section-title">THE IRON, DELIVERED</h2>
+        </div>
+        <div class="section-note">
+          <p>Chalk, kit and the good stuff. Members get 10% off everything.</p>
+          <span class="ship-note">Free shipping over ₹2,000 · 7-day returns</span>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"><!-- rendered by js/app.js --></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FEATURES ══════════════════ -->
+  <section class="section section--tint" id="features">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">04 — Facilities</p>
+          <h2 class="section-title">BUILT FOR PEOPLE<br>WHO KEEP SHOWING UP</h2>
+        </div>
+        <p class="section-note">Everything on this list is included in the ₹2,400 floor plan. Yes, including the sauna and the bad jokes.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-tile tilt reveal">
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <h3>24/7 smart access</h3>
+          <p>Tap in with your phone at 4am. Someone is always on the floor, staffed or not.</p>
+        </article>
+        <article class="feature-tile tilt reveal">
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></span>
+          <h3>3D form-check</h3>
+          <p>Two cameras on the main platform replay every lift in 3D on your member dashboard.</p>
+        </article>
+        <article class="feature-tile tilt reveal">
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 12h6M12 9v6"/></svg></span>
+          <h3>Sauna &amp; cold plunge</h3>
+          <p>Recovery suite with a 90°C sauna and a 6°C plunge. Towels included, screaming optional.</p>
+        </article>
+        <article class="feature-tile tilt reveal">
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V9M10 19V5M16 19v-7M22 19v-3"/></svg></span>
+          <h3>Progress dashboard</h3>
+          <p>Lifts, volume, streaks and body metrics tracked automatically in your profile.</p>
+        </article>
+        <article class="feature-tile tilt reveal">
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 3 8v5c0 5 4 7 9 8 5-1 9-3 9-8V8l-9-5Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3>No lock-in contract</h3>
+          <p>Month-to-month billing. Pause for a holiday, cancel in two taps, no retention script.</p>
+        </article>
+        <article class="feature-tile tilt reveal">
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M4 6h16M4 18h10"/></svg></span>
+          <h3>Free chalk &amp; straps</h3>
+          <p>A chalk bowl on every platform, spare straps behind the desk, and a bar you can actually grip.</p>
+        </article>
+        <article class="feature-tile tilt reveal">
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3h8v4a4 4 0 0 1-8 0V3Z"/><path d="M8 5H4v2a4 4 0 0 0 4 4M16 5h4v2a4 4 0 0 1-4 4M12 11v7M8 21h8"/></svg></span>
+          <h3>Guest passes</h3>
+          <p>Two free passes a month so your gym-shy friend has no excuse left.</p>
+        </article>
+        <article class="feature-tile tilt reveal">
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+          <h3>Member app</h3>
+          <p>Book classes, log sessions, see your 3D replays and buy chalk at 2am.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ TESTIMONIALS ══════════════════ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">05 — Members</p>
+          <h2 class="section-title">PEOPLE WHO STAYED</h2>
+        </div>
+        <div class="rating-block">
+          <strong>4.9</strong>
+          <div>
+            <span class="stars" aria-label="4.9 out of 5">★★★★★</span>
+            <em>from 1,240 reviews</em>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-grid">
+        <figure class="quote-card tilt reveal">
+          <div class="card-depth">
+            <span class="quote-mark">”</span>
+            <blockquote>I came in terrified of the squat rack. Six months later I pulled 120kg and the coach cried a little. Nobody here made me feel small — the opposite, actually.</blockquote>
+            <figcaption>
+              <span class="avatar avatar--lg">AS</span>
+              <span><strong>Ananya S.</strong><em>Member since 2023 · Strength coaching</em></span>
+            </figcaption>
+            <span class="stars">★★★★★</span>
+          </div>
+        </figure>
+
+        <figure class="quote-card tilt reveal">
+          <div class="card-depth">
+            <span class="quote-mark">”</span>
+            <blockquote>The 3D form replay is genuinely ridiculous. I fixed a knee cave I’d had for four years in one session. Also the sauna is the actual reason I renewed.</blockquote>
+            <figcaption>
+              <span class="avatar avatar--lg">RK</span>
+              <span><strong>Rahul K.</strong><em>Member since 2021 · Hypertrophy lab</em></span>
+            </figcaption>
+            <span class="stars">★★★★★</span>
+          </div>
+        </figure>
+
+        <figure class="quote-card tilt reveal">
+          <div class="card-depth">
+            <span class="quote-mark">”</span>
+            <blockquote>I train at 5:30am and there’s always someone to spot me and someone to laugh at my puns. It’s the only gym I’ve kept for more than three months, and I’ve tried nine.</blockquote>
+            <figcaption>
+              <span class="avatar avatar--lg">MF</span>
+              <span><strong>Meera F.</strong><em>Member since 2022 · Boxing + strength</em></span>
+            </figcaption>
+            <span class="stars">★★★★★</span>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ GALLERY ══════════════════ -->
+  <section class="section section--tint" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">06 — Gallery</p>
+          <h2 class="section-title">HAVE A LOOK AROUND</h2>
+        </div>
+        <p class="section-note">Rendered in 3D, exactly like the floor — minus the smell of chalk and pre-workout.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="gallery-tile gallery-tile--wide tilt" type="button" data-lightbox="assets/hero-3d.jpg" data-caption="The strength floor — 12 platforms, 4 racks, one very loud playlist">
+          <img src="assets/hero-3d.jpg" alt="The IronIc strength floor with dumbbell racks and orange lighting" loading="lazy">
+          <span class="gallery-label">The strength floor</span>
+          <span class="gallery-zoom">⤢</span>
+        </button>
+        <button class="gallery-tile tilt" type="button" data-lightbox="assets/gallery-dumbbells.jpg" data-caption="Chrome hex dumbbells — 2kg to 60kg, always re-racked (mostly)">
+          <img src="assets/gallery-dumbbells.jpg" alt="Chrome hex dumbbells lined up under orange light" loading="lazy">
+          <span class="gallery-label">Dumbbell wall</span>
+          <span class="gallery-zoom">⤢</span>
+        </button>
+        <button class="gallery-tile tilt" type="button" data-lightbox="assets/gallery-kettlebell.jpg" data-caption="The kettlebell corner — swings, carries and the occasional regret">
+          <img src="assets/gallery-kettlebell.jpg" alt="Matte black kettlebell with orange stripe on the gym floor" loading="lazy">
+          <span class="gallery-label">Kettlebell corner</span>
+          <span class="gallery-zoom">⤢</span>
+        </button>
+        <button class="gallery-tile tilt" type="button" data-lightbox="assets/gallery-boxing.jpg" data-caption="Boxing bay — six bags, one coach, zero mercy">
+          <img src="assets/gallery-boxing.jpg" alt="Punching bag hanging in the boxing bay" loading="lazy">
+          <span class="gallery-label">Boxing bay</span>
+          <span class="gallery-zoom">⤢</span>
+        </button>
+        <button class="gallery-tile tilt" type="button" data-lightbox="assets/about-3d.jpg" data-caption="Deadlift platform — calibrated plates and a 3D form camera">
+          <img src="assets/about-3d.jpg" alt="Athlete deadlifting in the IronIc platform area" loading="lazy">
+          <span class="gallery-label">Platform 01</span>
+          <span class="gallery-zoom">⤢</span>
+        </button>
+      </div>
+      <p class="gallery-note">Video walkthroughs are on our Instagram — <a href="https://www.instagram.com" target="_blank" rel="noopener">@ironicgym</a>.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FAQ ══════════════════ -->
+  <section class="section" id="faq">
+    <div class="container split split--faq">
+      <div class="faq-intro">
+        <p class="eyebrow">07 — FAQ</p>
+        <h2 class="section-title">QUESTIONS,<br><span class="metal">ANSWERED.</span></h2>
+        <p class="section-lead">Still stuck? The chatbot in the corner knows the timetable better than we do.</p>
+        <button class="btn btn-ghost" type="button" data-open-chat>Ask Rusty the bot</button>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>How much does membership cost?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>The floor plan is ₹2,400 a month and includes 24/7 access, all machines, sauna and two guest passes. Coached programmes start at ₹3,600 and 1:1 strength coaching is ₹4,200 a month. No joining fee, no lock-in.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>I’ve never touched a barbell. Is this place for me?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>Especially. Every new member gets a free 45-minute assessment and a two-week starter programme. About 40% of our members had never squatted before joining — you’ll be in very normal company.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What are the opening hours?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>24/7 for members via smart access. Staffed hours are 5:30am–10pm on weekdays and 7am–7pm on weekends. Coached classes run 6am–8pm Monday to Saturday.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I freeze or cancel my membership?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>Yes — pause for up to 8 weeks a year from your dashboard, or cancel with two taps. Billing stops at the end of the current cycle and there is no cancellation fee or awkward phone call.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Do you have parking and showers?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>Twelve covered two-wheeler spots and six car spots, plus overflow parking next door after 7pm. Eight showers, towels included, hair dryers that actually work.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is the shop stuff available at the gym?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>Everything in the shop is on the shelf at reception, and members get 10% off automatically at checkout. Orders over ₹2,000 ship free across India in 3–5 days.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ CONTACT ══════════════════ -->
+  <section class="section section--tint" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">08 — Contact</p>
+          <h2 class="section-title">COME THROW SOME IRON</h2>
+        </div>
+        <p class="section-note">Walk in any day between 7am and 9pm for a free tour. Ask for literally anyone — we all give the same tour.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card tilt">
+          <div class="card-depth">
+            <ul class="contact-list">
+              <li>
+                <span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+                <div><strong>IronIc Gym</strong><p>Unit 7, Ironworks Lane, Indiranagar<br>Bengaluru 560038</p></div>
+              </li>
+              <li>
+                <span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+                <div><strong>Call or WhatsApp</strong><p><a href="tel:+918041122334">+91 80 4112 2334</a></p></div>
+              </li>
+              <li>
+                <span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                <div><strong>Email</strong><p><a href="mailto:hello@ironicgym.in">hello@ironicgym.in</a></p></div>
+              </li>
+              <li>
+                <span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <div><strong>Hours</strong><p>Members 24/7 · Staffed 5:30am–10pm<br>Classes 6am–8pm, Mon–Sat</p></div>
+              </li>
+            </ul>
+            <div class="social-row">
+              <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+              <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5v-5Z"/></svg></a>
+              <a href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+              <a href="https://wa.me/918041122334" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 12a8 8 0 0 1-12 7l-4 1 1.2-4A8 8 0 1 1 20 12Z"/><path d="M8.5 9.5c0 3 2.5 5.5 5.5 5.5l1.5-1.6-2-1-.8 1c-1-.5-1.8-1.3-2.3-2.3l1-.8-1-2L8.5 9.5Z"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form tilt" id="contactForm" novalidate>
+          <div class="card-depth">
+            <h3>Book a free trial session</h3>
+            <p class="form-note">We’ll reply within one working day. No 14-call follow-up, promise.</p>
+            <div class="field-row">
+              <label class="field">
+                <span>Your name</span>
+                <input type="text" name="name" id="contactName" placeholder="Ananya Sharma" autocomplete="name">
+                <em class="field-error" data-error-for="name"></em>
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="email" id="contactEmail" placeholder="you@example.com" autocomplete="email">
+                <em class="field-error" data-error-for="email"></em>
+              </label>
+            </div>
+            <label class="field">
+              <span>What are you training for?</span>
+              <select name="goal" id="contactGoal">
+                <option value="">Pick a goal (optional)</option>
+                <option>Get stronger</option>
+                <option>Build muscle</option>
+                <option>Lose fat</option>
+                <option>Boxing &amp; conditioning</option>
+                <option>Recovery &amp; mobility</option>
+                <option>Just want a tour</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" id="contactMessage" rows="4" placeholder="Tell us what you’re working with — injuries, experience, preferred timings…"></textarea>
+              <em class="field-error" data-error-for="message"></em>
+            </label>
+            <label class="checkline">
+              <input type="checkbox" id="contactConsent" name="consent">
+              <span>I’m happy to be contacted about my enquiry.</span>
+              <em class="field-error" data-error-for="consent"></em>
+            </label>
+            <button class="btn btn-primary btn-block" type="submit">Send it
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-success" id="contactSuccess" hidden>Got it. Check your inbox for a confirmation — we’ll see you on the floor.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="#home">
+        <span class="brand-plate" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="26" height="26"><path d="M9 20h22M13 13v14M27 13v14M6 16v8M34 16v8" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-text">IRON<span class="brand-accent">IC</span><em>GYM</em></span>
+      </a>
+      <p>Strength club, Bengaluru. Serious about iron, unserious about everything else.</p>
+      <form class="news-form" id="newsForm" novalidate>
+        <label class="field">
+          <span>Get the weekly “chalk talk”</span>
+          <div class="news-row">
+            <input type="email" id="newsEmail" placeholder="you@example.com" aria-label="Email for newsletter">
+            <button class="btn btn-primary btn-sm" type="submit">Join</button>
+          </div>
+          <em class="field-error" data-error-for="newsEmail"></em>
+        </label>
+      </form>
+    </div>
+
+    <nav class="footer-col" aria-label="Footer sections">
+      <h4>Gym</h4>
+      <a href="#about">About us</a>
+      <a href="#services">Services</a>
+      <a href="#features">Facilities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <nav class="footer-col" aria-label="Footer shop and support">
+      <h4>Shop</h4>
+      <a href="#products">All products</a>
+      <a href="#products">Pre-workout</a>
+      <a href="#products">Dumbbells</a>
+      <a href="#products">Apparel</a>
+      <a href="#contact">Shipping &amp; returns</a>
+    </nav>
+    <nav class="footer-col" aria-label="Footer contact">
+      <h4>Visit</h4>
+      <a href="#contact">Unit 7, Ironworks Lane</a>
+      <a href="#contact">Indiranagar, Bengaluru</a>
+      <a href="tel:+918041122334">+91 80 4112 2334</a>
+      <a href="mailto:hello@ironicgym.in">hello@ironicgym.in</a>
+      <a href="#contact">Open 24/7 for members</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year">2026</span> IronIc Gym. A demo site — nothing here takes real payments.</p>
+    <div class="footer-legal">
+      <a href="#faq">Terms</a><a href="#faq">Privacy</a><a href="#contact">Accessibility</a>
+      <button class="linklike" type="button" id="footerTheme">Toggle theme</button>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════ SEARCH OVERLAY ══════════════════ -->
+<div class="overlay" id="searchOverlay" hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search IronIc Gym">
+    <div class="search-head">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.4-3.4"/></svg>
+      <input type="search" id="searchInput" placeholder="Search services, gear, FAQs…" autocomplete="off" aria-label="Search query">
+      <button class="icon-btn" type="button" id="searchClose" aria-label="Close search">✕</button>
+    </div>
+    <div class="search-body" id="searchResults">
+      <p class="search-hint">Try “membership”, “dumbbell”, “boxing” or “parking”.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CART DRAWER ══════════════════ -->
+<aside class="drawer" id="cartDrawer" hidden aria-label="Shopping cart">
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <header class="drawer-head">
+      <h3 id="cartTitle">Your cart <span id="cartQtyLabel">(0)</span></h3>
+      <button class="icon-btn" type="button" data-close-cart aria-label="Close cart">✕</button>
+    </header>
+    <div class="drawer-body" id="cartItems"></div>
+    <footer class="drawer-foot">
+      <div class="cart-line"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+      <div class="cart-line"><span>Shipping</span><strong id="cartShipping">—</strong></div>
+      <div class="cart-line cart-line--total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+      <p class="cart-perk">Members save 10% automatically at checkout.</p>
+      <button class="btn btn-primary btn-block" type="button" id="checkoutBtn">Checkout</button>
+      <button class="btn btn-ghost btn-block btn-sm" type="button" data-close-cart>Keep shopping</button>
+    </footer>
+  </div>
+</aside>
+
+<!-- ══════════════════ NOTIFICATIONS ══════════════════ -->
+<aside class="notif-panel" id="notifPanel" hidden aria-label="Notifications">
+  <header>
+    <h3>Notifications</h3>
+    <button class="linklike" type="button" id="notifClear">Clear all</button>
+  </header>
+  <ul id="notifList"></ul>
+</aside>
+
+<!-- ══════════════════ AUTH MODAL ══════════════════ -->
+<div class="modal" id="authModal" hidden>
+  <div class="modal-card modal-card--auth" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="icon-btn modal-close" type="button" data-close-modal aria-label="Close">✕</button>
+    <p class="eyebrow">IronIc members</p>
+    <h2 id="authTitle">Welcome to the iron side.</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab is-active" type="button" role="tab" aria-selected="true" data-auth-tab="login">Log in</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-auth-tab="signup">Sign up</button>
+    </div>
+
+    <form class="auth-form" id="loginForm" novalidate>
+      <label class="field">
+        <span>Email</span>
+        <input type="email" id="loginEmail" autocomplete="email" placeholder="you@example.com">
+        <em class="field-error" data-error-for="loginEmail"></em>
+      </label>
+      <label class="field">
+        <span>Password</span>
+        <input type="password" id="loginPassword" autocomplete="current-password" placeholder="••••••••">
+        <em class="field-error" data-error-for="loginPassword"></em>
+      </label>
+      <button class="btn btn-primary btn-block" type="submit">Log in</button>
+      <p class="auth-hint">New here? <button class="linklike" type="button" data-auth-tab="signup">Make an account</button> — the trial is free.</p>
+      <p class="auth-demo">Demo site: accounts are stored only in this browser.</p>
+    </form>
+
+    <form class="auth-form" id="signupForm" hidden novalidate>
+      <label class="field">
+        <span>Full name</span>
+        <input type="text" id="signupName" autocomplete="name" placeholder="Ananya Sharma">
+        <em class="field-error" data-error-for="signupName"></em>
+      </label>
+      <label class="field">
+        <span>Email</span>
+        <input type="email" id="signupEmail" autocomplete="email" placeholder="you@example.com">
+        <em class="field-error" data-error-for="signupEmail"></em>
+      </label>
+      <label class="field">
+        <span>Password</span>
+        <input type="password" id="signupPassword" autocomplete="new-password" placeholder="At least 8 characters">
+        <em class="field-error" data-error-for="signupPassword"></em>
+      </label>
+      <label class="field">
+        <span>Pick a plan</span>
+        <select id="signupPlan">
+          <option value="Floor">Floor — ₹2,400/mo</option>
+          <option value="Coached">Coached — ₹3,600/mo</option>
+          <option value="1:1 Strength">1:1 Strength — ₹4,200/mo</option>
+        </select>
+      </label>
+      <label class="checkline">
+        <input type="checkbox" id="signupTerms">
+        <span>I’m okay with the demo terms (and re-racking my weights).</span>
+        <em class="field-error" data-error-for="signupTerms"></em>
+      </label>
+      <button class="btn btn-primary btn-block" type="submit">Start my 7-day trial</button>
+    </form>
+  </div>
+</div>
+
+<!-- ══════════════════ PROFILE MODAL ══════════════════ -->
+<div class="modal" id="profileModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+    <button class="icon-btn modal-close" type="button" data-close-modal aria-label="Close">✕</button>
+    <div class="profile-head">
+      <span class="avatar avatar--xl" id="profileInitials">IG</span>
+      <div>
+        <p class="eyebrow">Member profile</p>
+        <h2 id="profileTitle">Your account</h2>
+      </div>
+    </div>
+    <dl class="profile-grid">
+      <div><dt>Name</dt><dd id="profileName">—</dd></div>
+      <div><dt>Email</dt><dd id="profileEmail">—</dd></div>
+      <div><dt>Plan</dt><dd id="profilePlan">—</dd></div>
+      <div><dt>Member since</dt><dd id="profileSince">—</dd></div>
+      <div><dt>Guest passes left</dt><dd>2 this month</dd></div>
+      <div><dt>Billing</dt><dd>Monthly · no lock-in</dd></div>
+    </dl>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" id="openDashboard">Open dashboard</button>
+      <button class="btn btn-ghost" type="button" id="logoutBtn">Log out</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ DASHBOARD MODAL ══════════════════ -->
+<div class="modal" id="dashModal" hidden>
+  <div class="modal-card modal-card--wide" role="dialog" aria-modal="true" aria-labelledby="dashTitle">
+    <button class="icon-btn modal-close" type="button" data-close-modal aria-label="Close">✕</button>
+    <p class="eyebrow">Member dashboard</p>
+    <h2 id="dashTitle">Hey <span id="dashName">athlete</span>, you’re on a roll.</h2>
+    <div class="dash-stats">
+      <div class="dash-stat"><span>Sessions this month</span><strong id="dashSessions">18</strong><em>▲ 4 vs last month</em></div>
+      <div class="dash-stat"><span>Current streak</span><strong id="dashStreak">12 days</strong><em>Best: 21 days</em></div>
+      <div class="dash-stat"><span>Volume lifted</span><strong id="dashVolume">42.3t</strong><em>Last 30 days</em></div>
+      <div class="dash-stat"><span>Next class</span><strong>Sat 7:00</strong><em>Strength 101 · Coach Adi</em></div>
+    </div>
+
+    <div class="dash-grid">
+      <div class="dash-panel">
+        <h3>Training volume</h3>
+        <p class="dash-sub">Last 7 sessions, tonnes lifted</p>
+        <div class="bars" id="dashBars" role="img" aria-label="Bar chart of volume lifted over the last seven sessions">
+          <span style="--h:52%"></span><span style="--h:68%"></span><span style="--h:44%"></span><span style="--h:79%"></span><span style="--h:63%"></span><span style="--h:91%"></span><span style="--h:74%"></span>
+        </div>
+      </div>
+      <div class="dash-panel">
+        <h3>Recent activity</h3>
+        <ul class="activity" id="dashActivity">
+          <li><span class="dot"></span><div><strong>Lower body — squat focus</strong><em>Today · 6,240 kg · 62 min</em></div></li>
+          <li><span class="dot"></span><div><strong>Boxing conditioning</strong><em>Wednesday · 41 min</em></div></li>
+          <li><span class="dot"></span><div><strong>Form check: deadlift</strong><em>Tuesday · 3D replay saved</em></div></li>
+          <li><span class="dot"></span><div><strong>Sauna + mobility</strong><em>Monday · 25 min</em></div></li>
+        </ul>
+      </div>
+    </div>
+    <p class="dash-foot">This dashboard uses sample training data for the demo.</p>
+  </div>
+</div>
+
+<!-- ══════════════════ CHECKOUT MODAL ══════════════════ -->
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <button class="icon-btn modal-close" type="button" data-close-modal aria-label="Close">✕</button>
+    <div id="checkoutView">
+      <p class="eyebrow">Secure checkout · demo</p>
+      <h2 id="checkoutTitle">Card details</h2>
+      <p class="form-note">This is a demonstration checkout. No card is charged and no details leave your browser.</p>
+      <form id="checkoutForm" novalidate>
+        <div class="field-row">
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" id="payName" autocomplete="cc-name" placeholder="Name on card">
+            <em class="field-error" data-error-for="payName"></em>
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" id="payEmail" autocomplete="email" placeholder="you@example.com">
+            <em class="field-error" data-error-for="payEmail"></em>
+          </label>
+        </div>
+        <label class="field">
+          <span>Card number</span>
+          <input type="text" id="payCard" inputmode="numeric" autocomplete="cc-number" placeholder="4242 4242 4242 4242" maxlength="19">
+          <em class="field-error" data-error-for="payCard"></em>
+        </label>
+        <div class="field-row">
+          <label class="field">
+            <span>Expiry</span>
+            <input type="text" id="payExp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5">
+            <em class="field-error" data-error-for="payExp"></em>
+          </label>
+          <label class="field">
+            <span>CVC</span>
+            <input type="password" id="payCvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4">
+            <em class="field-error" data-error-for="payCvc"></em>
+          </label>
+        </div>
+        <div class="checkout-total"><span>Total to pay</span><strong id="payTotal">₹0</strong></div>
+        <button class="btn btn-primary btn-block" type="submit" id="paySubmit">Pay now</button>
+        <p class="auth-demo">Try 4242 4242 4242 4242 · any future expiry · any 3 digits.</p>
+      </form>
+    </div>
+    <div id="payDone" hidden class="pay-done">
+      <span class="pay-check">✓</span>
+      <h2>Order placed.</h2>
+      <p>Thanks! This was a demo — nothing was charged. Your order reference is <strong id="orderId">—</strong>.</p>
+      <button class="btn btn-primary" type="button" data-close-modal>Back to the gym</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ LIGHTBOX ══════════════════ -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="icon-btn lightbox-close" type="button" aria-label="Close image">✕</button>
+  <figure>
+    <img id="lightboxImg" src="" alt="">
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+</div>
+
+<!-- ══════════════════ CHAT WIDGET ══════════════════ -->
+<div class="chat" id="chatWidget">
+  <div class="chat-panel" id="chatPanel" hidden>
+    <header>
+      <span class="chat-avatar">R</span>
+      <div><strong>Rusty</strong><em>IronIc’s gym bot · online</em></div>
+      <button class="icon-btn" type="button" id="chatClose" aria-label="Close chat">✕</button>
+    </header>
+    <div class="chat-log" id="chatLog" aria-live="polite"></div>
+    <div class="chat-chips" id="chatChips">
+      <button type="button">Membership price</button>
+      <button type="button">Opening hours</button>
+      <button type="button">Book a trial</button>
+      <button type="button">Talk to a human</button>
+    </div>
+    <form class="chat-form" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Ask Rusty anything…" autocomplete="off" aria-label="Message">
+      <button class="icon-btn chat-send" type="submit" aria-label="Send">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 20 4l-6 16-3-6-7-2Z"/></svg>
+      </button>
+    </form>
+  </div>
+  <button class="chat-fab" type="button" id="chatToggle" aria-label="Open chat with Rusty" aria-expanded="false">
+    <svg class="fab-chat" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12Z"/><path d="M8.5 11.5h7M8.5 14.5h4"/></svg>
+    <svg class="fab-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    <span class="chat-ping"></span>
+  </button>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
